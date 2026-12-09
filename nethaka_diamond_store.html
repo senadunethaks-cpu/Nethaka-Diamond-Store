@@ -48,14 +48,14 @@ footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #f
 <script>
 const defaults=[
  {name:"100 Diamonds",qty:"Starter pack",price:300,type:"diamond",emoji:"💎"},
- {name:"310 Diamonds",qty:"Popular pack",price:300,type:"diamond",emoji:"💎"},
- {name:"520 Diamonds",qty:"Value pack",price:450,type:"diamond",emoji:"💎"},
- {name:"1060 Diamonds",qty:"Big pack",price:950,type:"diamond",emoji:"💎"},
+ {name:"310 Diamonds",qty:"Popular pack",price:500,type:"diamond",emoji:"💎"},
+ {name:"520 Diamonds",qty:"Value pack",price:550,type:"diamond",emoji:"💎"},
+ {name:"1060 Diamonds",qty:"Big pack",price:1500,type:"diamond",emoji:"💎"},
  {name:"2180 Diamonds",qty:"Mega pack",price:2500,type:"diamond",emoji:"💎"},
  {name:"5600 Diamonds",qty:"Ultimate pack",price:6000,type:"diamond",emoji:"💎"},
- {name:"Weekly Lite",qty:"Weekly Lite Membership",price:0,type:"membership",emoji:"👑"},
- {name:"Weekly",qty:"Weekly Membership",price:0,type:"membership",emoji:"👑"},
- {name:"Monthly",qty:"Monthly Membership",price:0,type:"membership",emoji:"👑"}
+ {name:"Weekly Lite",qty:"Weekly Lite Membership",price:120,type:"membership",emoji:"👑"},
+ {name:"Weekly",qty:"Weekly Membership",price:500,type:"membership",emoji:"👑"},
+ {name:"Monthly",qty:"Monthly Membership",price:2500,type:"membership",emoji:"👑"}
 ];
 let items=loadPrices();
 function loadPrices(){try{const saved=JSON.parse(localStorage.getItem("nethakaStorePrices"));if(Array.isArray(saved)&&saved.length===defaults.length)return saved;}catch(e){}return defaults.map(x=>({...x}));}
