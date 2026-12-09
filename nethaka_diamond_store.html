@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090612">
+<title>Nethaka Diamond Store | Free Fire Top-Up</title>
+<style>
+:root{--bg:#090612;--panel:#151022;--panel2:#201735;--text:#f7f2ff;--muted:#b9adc9;--purple:#a56bff;--pink:#ed65df;--line:#38284e;--good:#8ce8c0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:radial-gradient(ellipse at 80% 0%,#402064 0,transparent 36%),radial-gradient(ellipse at 5% 30%,#241448 0,transparent 32%),var(--bg);color:var(--text)}
+header{display:flex;justify-content:space-between;align-items:center;padding:17px max(5vw,18px);border-bottom:1px solid #ffffff18;background:#090612e8;position:sticky;top:0;backdrop-filter:blur(12px);z-index:3}
+.logo{font-weight:950;letter-spacing:1px}.logo span{color:var(--purple)}nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:14px}nav button,.admin-open{background:#a56bff20;border:1px solid #a56bff88;color:#d9bdff;padding:9px 13px;border-radius:10px;cursor:pointer;margin-left:16px}
+main{max-width:1120px;margin:auto;padding:40px 20px 75px}.hero{text-align:center;padding:48px 0 55px}.eyebrow{color:#d5b5ff;font-weight:850;letter-spacing:3px;font-size:12px}.hero h1{font-size:clamp(36px,7vw,68px);line-height:1.02;margin:14px 0}.hero h1 span{background:linear-gradient(90deg,#c79aff,#ff8be8);background-clip:text;color:transparent;text-shadow:0 0 35px #a56bff44}.hero p{color:var(--muted);max-width:620px;margin:0 auto 24px;line-height:1.75}.tag{display:inline-block;border:1px solid #a56bff66;background:#a56bff16;padding:10px 16px;border-radius:30px;color:#e4d2ff;font-size:12px}
+.section-title{display:flex;justify-content:space-between;align-items:end;margin:28px 0 17px}.section-title h2{margin:0;font-size:25px}.section-title p{color:var(--muted);font-size:13px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px;position:relative;overflow:hidden;box-shadow:0 12px 30px #0002}.product:before{content:"";position:absolute;width:125px;height:125px;border-radius:50%;background:#a56bff16;right:-45px;top:-50px}.product .emoji{font-size:31px}.product h3{margin:10px 0 4px;font-size:19px}.qty{color:var(--muted);font-size:13px}.price{font-size:24px;font-weight:900;margin:17px 0 14px}.price small{font-size:11px;color:var(--muted);font-weight:500}.buy{width:100%;border:0;border-radius:10px;padding:12px;background:linear-gradient(90deg,#b889ff,#f17fe2);font-weight:900;color:#170c25;cursor:pointer}.buy:hover{filter:brightness(1.08)}
+.checkout{margin-top:38px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:24px}.checkout h2{margin-top:0}.field{margin:13px 0}.field label{display:block;color:var(--muted);font-size:13px;margin-bottom:7px}.field input,.field select{width:100%;padding:13px;border-radius:10px;border:1px solid var(--line);background:#0c0815;color:var(--text);font:inherit}.note{font-size:12px;color:var(--muted);line-height:1.7}.summary{background:#0d0917;border:1px solid var(--line);padding:18px;border-radius:14px}.summary p{display:flex;justify-content:space-between;gap:12px;color:var(--muted)}.summary strong{color:var(--text);text-align:right}.notice{margin-top:14px;padding:13px;border-radius:10px;background:#a56bff12;border:1px solid #a56bff44;color:#e1ccff;font-size:12px;line-height:1.7}
+.payment{margin-top:25px;background:linear-gradient(135deg,#201735,#151022);border:1px solid var(--line);border-radius:18px;padding:22px}.payment h2{margin-top:0}.admin{display:none;margin:28px 0;background:var(--panel);border:1px solid var(--purple);border-radius:18px;padding:22px}.admin.show{display:block}.admin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.admin input{width:100%;padding:11px;border-radius:9px;border:1px solid var(--line);background:#0c0815;color:white}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.secondary{padding:11px 15px;border-radius:9px;border:1px solid var(--line);background:#302344;color:white;cursor:pointer}.admin-warning{color:#f5d79a;font-size:12px;line-height:1.7;margin-top:12px}
+footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #ffffff12;font-size:12px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#201735;border:1px solid var(--purple);padding:14px 18px;border-radius:12px;display:none;max-width:90%;z-index:5;box-shadow:0 10px 35px #0008}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.checkout{grid-template-columns:1fr}nav{display:none}.admin-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.section-title{display:block}.section-title p{margin-top:6px}main{padding-left:15px;padding-right:15px}}
+</style>
+</head>
+<body>
+<header><div class="logo">NETHAKA <span>DIAMOND STORE</span></div><nav><a href="#diamonds">Diamonds</a><a href="#memberships">Memberships</a><a href="#order">Order</a><button type="button" onclick="toggleAdmin()">Admin Panel</button></nav></header>
+<main>
+<section class="hero"><div class="eyebrow">FAST • SIMPLE • PLAYER FIRST</div><h1>POWER UP YOUR<br><span>GAME.</span></h1><p>Welcome to Nethaka Diamond Store. Choose a Free Fire diamond package or membership and prepare your order.</p><div class="tag">💎 FREE FIRE TOP-UP STORE</div></section>
+
+<section class="admin" id="admin"><h2>Store Admin Panel</h2><p class="note">මෙහි මිල ගණන් මෙම browser එකේ පමණක් save වේ.</p><div class="admin-grid" id="adminFields"></div><div class="admin-actions"><button class="buy" style="width:auto" type="button" onclick="savePrices()">Save prices</button><button class="secondary" type="button" onclick="resetPrices()">Reset default prices</button><button class="secondary" type="button" onclick="toggleAdmin()">Close</button></div><p class="admin-warning">Security note: This is a starter demo, not a secure live admin system. Anyone who can open this page may access this panel. For public use, add a protected admin login and shared database. Do not collect game passwords or OTPs.</p></section>
+
+<section id="diamonds"><div class="section-title"><h2>💎 Diamond Packages</h2><p>Prices in Sri Lankan Rupees (LKR).</p></div><div class="grid" id="diamondProducts"></div></section>
+<section id="memberships"><div class="section-title"><h2>👑 Memberships</h2><p>Choose a membership package.</p></div><div class="grid" id="membershipProducts"></div></section>
+
+<section class="checkout" id="order">
+<div><h2>Prepare your order</h2><p class="note">Select a package and enter your in-game Player ID. Never enter your game password or OTP.</p>
+<div class="field"><label for="player">Free Fire Player ID</label><input id="player" inputmode="numeric" placeholder="Enter your Player ID"></div>
+<div class="field"><label for="region">Region</label><select id="region"><option>Sri Lanka</option><option>Other</option></select></div>
+<div class="field"><label for="package">Selected package</label><select id="package"></select></div>
+<button class="buy" type="button" onclick="prepareOrder()">Prepare order</button>
+<div class="notice">මෙය order details සකස් කරන demo එකක් පමණයි. Payment එකක් ස්වයංක්‍රීයව සිදු නොවේ.</div>
+</div>
+<div><h2>Order summary</h2><div class="summary"><p><span>Store</span><strong>Nethaka Diamond Store</strong></p><p><span>Package</span><strong id="sumPackage">Not selected</strong></p><p><span>Price</span><strong id="sumPrice">Select a package</strong></p><p><span>Player ID</span><strong id="sumPlayer">Not entered</strong></p></div><p class="note">Check the package and Player ID carefully before contacting the store owner.</p></div>
+</section>
+
+<section class="payment"><h2>💳 EZ CASH Payment</h2><p class="note">EZ CASH payment instructions will be added here after the store owner confirms the correct receiving account and payment process. Do not send money to an unverified number. Ask a parent or trusted adult to help verify payments.</p></section>
+</main>
+<footer>Nethaka Diamond Store · Independent fan-made storefront concept. Not affiliated with or endorsed by Garena.</footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const defaults=[
+ {name:"100 Diamonds",qty:"Starter pack",price:300,type:"diamond",emoji:"💎"},
+ {name:"310 Diamonds",qty:"Popular pack",price:300,type:"diamond",emoji:"💎"},
+ {name:"520 Diamonds",qty:"Value pack",price:450,type:"diamond",emoji:"💎"},
+ {name:"1060 Diamonds",qty:"Big pack",price:950,type:"diamond",emoji:"💎"},
+ {name:"2180 Diamonds",qty:"Mega pack",price:2500,type:"diamond",emoji:"💎"},
+ {name:"5600 Diamonds",qty:"Ultimate pack",price:6000,type:"diamond",emoji:"💎"},
+ {name:"Weekly Lite",qty:"Weekly Lite Membership",price:0,type:"membership",emoji:"👑"},
+ {name:"Weekly",qty:"Weekly Membership",price:0,type:"membership",emoji:"👑"},
+ {name:"Monthly",qty:"Monthly Membership",price:0,type:"membership",emoji:"👑"}
+];
+let items=loadPrices();
+function loadPrices(){try{const saved=JSON.parse(localStorage.getItem("nethakaStorePrices"));if(Array.isArray(saved)&&saved.length===defaults.length)return saved;}catch(e){}return defaults.map(x=>({...x}));}
+const diamondBox=document.getElementById("diamondProducts"),membershipBox=document.getElementById("membershipProducts"),select=document.getElementById("package");
+function renderStore(){
+ diamondBox.innerHTML="";membershipBox.innerHTML="";select.innerHTML="";
+ items.forEach((p,i)=>{
+  const card=document.createElement("article");card.className="product";
+  card.innerHTML=`<div class="emoji">${p.emoji}</div><h3>${p.name}</h3><div class="qty">${p.qty}</div><div class="price">${Number(p.price)>0?"Rs. "+Number(p.price).toLocaleString("en-LK"):"Price not set"} <small>LKR</small></div><button class="buy" type="button" data-index="${i}">Select package</button>`;
+  (p.type==="diamond"?diamondBox:membershipBox).appendChild(card);
+  const option=document.createElement("option");option.value=i;option.textContent=p.name;select.appendChild(option);
+ });
+ updateSummary();
+}
+function updateSummary(){const p=items[Number(select.value)||0];if(!p)return;document.getElementById("sumPackage").textContent=p.name;document.getElementById("sumPrice").textContent=Number(p.price)>0?"Rs. "+Number(p.price).toLocaleString("en-LK"):"Price not set";}
+select.addEventListener("change",updateSummary);
+[diamondBox,membershipBox].forEach(box=>box.addEventListener("click",e=>{if(e.target.matches("button[data-index]")){select.value=e.target.dataset.index;updateSummary();document.getElementById("order").scrollIntoView({behavior:"smooth"});}}));
+function renderAdmin(){const box=document.getElementById("adminFields");box.innerHTML="";items.forEach((p,i)=>{const wrap=document.createElement("div");wrap.className="field";const label=document.createElement("label");label.textContent=p.name+" — Price (LKR)";const input=document.createElement("input");input.type="number";input.min="0";input.step="1";input.id="price-"+i;input.value=p.price;wrap.append(label,input);box.appendChild(wrap);});}
+function toggleAdmin(){const panel=document.getElementById("admin");panel.classList.toggle("show");if(panel.classList.contains("show")){renderAdmin();panel.scrollIntoView({behavior:"smooth"});}}
+function savePrices(){const updated=items.map((p,i)=>({...p,price:Number(document.getElementById("price-"+i).value)}));if(updated.some(p=>!Number.isFinite(p.price)||p.price<0)){showToast("Enter valid prices for all packages.");return;}items=updated;localStorage.setItem("nethakaStorePrices",JSON.stringify(items));renderStore();renderAdmin();showToast("Prices saved in this browser.");}
+function resetPrices(){items=defaults.map(x=>({...x}));localStorage.removeItem("nethakaStorePrices");renderStore();renderAdmin();showToast("Default prices restored.");}
+function prepareOrder(){const player=document.getElementById("player").value.trim();if(!/^[0-9]{5,20}$/.test(player)){showToast("Please enter a valid numeric Player ID.");return;}const p=items[Number(select.value)||0];document.getElementById("sumPlayer").textContent=player;if(!Number(p.price)){showToast("Please ask the store owner to set this membership price first.");return;}showToast("Order details prepared. No payment has been made.");}
+function showToast(msg){const t=document.getElementById("toast");t.textContent=msg;t.style.display="block";setTimeout(()=>t.style.display="none",4200);}
+renderStore();
+</script>
+</body>
+</html>
